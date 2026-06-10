@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LP制作ポートフォリオ | Syamiko</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="nav-logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="#about">プロフィール</a></li>
+        <li><a href="#skills">対応技術</a></li>
+        <li><a href="#works">作品一覧</a></li>
+        <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about" class="mobile-link">プロフィール</a></li>
+        <li><a href="#skills" class="mobile-link">対応技術</a></li>
+        <li><a href="#works" class="mobile-link">作品一覧</a></li>
+        <li><a href="#contact" class="mobile-link">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <p class="hero-label">LP制作 / ランディングページ専門</p>
+      <h1 class="hero-title">
+        成果につながる<br>
+        <span class="accent">LP</span>を、届けます。
+      </h1>
+      <p class="hero-desc">集客・問い合わせ獲得に特化したランディングページを制作します。<br>デザインから実装まで、一貫してお任せください。</p>
+      <div class="hero-actions">
+        <a href="#works" class="btn btn-primary">作品を見る</a>
+        <a href="#contact" class="btn btn-secondary">無料相談する</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">About</p>
+        <h2 class="section-title">プロフィール</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-avatar">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="38" r="22" fill="#6366f1" opacity="0.15"/>
+              <circle cx="50" cy="36" r="18" fill="#6366f1" opacity="0.3"/>
+              <path d="M18 88c0-17.7 14.3-32 32-32s32 14.3 32 32" fill="#6366f1" opacity="0.2"/>
+              <circle cx="50" cy="36" r="14" fill="#6366f1"/>
+              <text x="50" y="41" text-anchor="middle" fill="white" font-size="14" font-family="Inter" font-weight="600">LP</text>
+            </svg>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3 class="about-name">Syamiko</h3>
+          <p class="about-role">LP制作エンジニア / Webデザイナー</p>
+          <p class="about-bio">
+            コンバージョン（CV）を最大化するランディングページ制作を専門としています。
+            美容・不動産・SaaSなど多業種での制作実績があり、
+            クライアントのビジネス目標に合わせた設計・デザイン・実装を一貫して担当します。
+          </p>
+          <ul class="about-tags">
+            <li>HTML / CSS / JavaScript</li>
+            <li>レスポンシブ対応</li>
+            <li>高速表示最適化</li>
+            <li>SEO対策</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Skills</p>
+        <h2 class="section-title">対応技術</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#f97316" opacity=".12"/><path d="M8 8h24l-2 22-10 3-10-3L8 8z" stroke="#f97316" stroke-width="2" stroke-linejoin="round"/><path d="M20 10v22M14 14h12M15 19h10M16 24h8" stroke="#f97316" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="skill-name">HTML5 / CSS3</h3>
+          <p class="skill-desc">セマンティックなマークアップ、Flexbox / Grid レイアウト、アニメーション実装</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#eab308" opacity=".12"/><circle cx="20" cy="20" r="12" stroke="#eab308" stroke-width="2"/><path d="M20 14v6l4 4" stroke="#eab308" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">スムーズスクロール、フォームバリデーション、インタラクション実装</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#06b6d4" opacity=".12"/><rect x="8" y="8" width="24" height="18" rx="3" stroke="#06b6d4" stroke-width="2"/><path d="M14 30h12M20 26v4" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="skill-name">レスポンシブデザイン</h3>
+          <p class="skill-desc">モバイルファースト設計、全デバイス最適化、クロスブラウザ対応</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#8b5cf6" opacity=".12"/><path d="M10 28l8-16 6 10 4-6 6 12" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="skill-name">パフォーマンス最適化</h3>
+          <p class="skill-desc">画像最適化、表示速度改善、Core Web Vitals 対応</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#10b981" opacity=".12"/><circle cx="20" cy="18" r="8" stroke="#10b981" stroke-width="2"/><path d="M10 32c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="#10b981" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="skill-name">UX / CVR最適化</h3>
+          <p class="skill-desc">ファーストビュー設計、CTA配置最適化、離脱防止施策</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#6366f1" opacity=".12"/><path d="M12 20h16M20 12l8 8-8 8" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="skill-name">WordPress / CMS対応</h3>
+          <p class="skill-desc">WordPress テーマ化、更新が容易な構成、既存サイトへの組み込み</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section" id="works">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Works</p>
+        <h2 class="section-title">作品一覧</h2>
+      </div>
+      <div class="works-grid">
+
+        <!-- Work 1 -->
+        <article class="work-card">
+          <div class="work-thumb work-thumb--beauty">
+            <div class="work-thumb-inner">
+              <div class="mock-header">
+                <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+              </div>
+              <div class="mock-hero mock-hero--pink">
+                <p class="mock-label">Beauty Clinic</p>
+                <p class="mock-title">美しさを、<br>もっと自由に。</p>
+                <div class="mock-btn">無料カウンセリング</div>
+              </div>
+              <div class="mock-section">
+                <div class="mock-bar short"></div>
+                <div class="mock-bar"></div>
+                <div class="mock-bar medium"></div>
+              </div>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-meta">
+              <span class="work-category">美容・医療</span>
+              <span class="work-year">2024</span>
+            </div>
+            <h3 class="work-title">美容クリニック LP</h3>
+            <p class="work-desc">高単価施術の問い合わせ獲得を目的としたLP。高級感のあるビジュアルと明確なCTAで予約率向上を実現。</p>
+            <ul class="work-tags">
+              <li>HTML / CSS</li>
+              <li>アニメーション</li>
+              <li>予約フォーム連携</li>
+            </ul>
+            <div class="work-actions">
+              <a href="#" class="btn-link">詳細を見る <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Work 2 -->
+        <article class="work-card">
+          <div class="work-thumb work-thumb--realestate">
+            <div class="work-thumb-inner">
+              <div class="mock-header">
+                <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+              </div>
+              <div class="mock-hero mock-hero--navy">
+                <p class="mock-label">Real Estate</p>
+                <p class="mock-title">理想の住まいを、<br>今すぐ探す。</p>
+                <div class="mock-btn">物件を探す</div>
+              </div>
+              <div class="mock-section">
+                <div class="mock-bar short"></div>
+                <div class="mock-bar"></div>
+                <div class="mock-bar medium"></div>
+              </div>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-meta">
+              <span class="work-category">不動産</span>
+              <span class="work-year">2024</span>
+            </div>
+            <h3 class="work-title">不動産 LP</h3>
+            <p class="work-desc">物件問い合わせ・来場予約に特化したLP。信頼感を重視したデザインで資料請求CVRを改善。</p>
+            <ul class="work-tags">
+              <li>HTML / CSS / JS</li>
+              <li>マップ埋め込み</li>
+              <li>フォーム最適化</li>
+            </ul>
+            <div class="work-actions">
+              <a href="#" class="btn-link">詳細を見る <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Work 3 -->
+        <article class="work-card">
+          <div class="work-thumb work-thumb--saas">
+            <div class="work-thumb-inner">
+              <div class="mock-header">
+                <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+              </div>
+              <div class="mock-hero mock-hero--indigo">
+                <p class="mock-label">AI SaaS</p>
+                <p class="mock-title">会議を、<br>AIが変える。</p>
+                <div class="mock-btn">無料トライアル</div>
+              </div>
+              <div class="mock-section">
+                <div class="mock-bar short"></div>
+                <div class="mock-bar"></div>
+                <div class="mock-bar medium"></div>
+              </div>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-meta">
+              <span class="work-category">AI / SaaS</span>
+              <span class="work-year">2025</span>
+            </div>
+            <h3 class="work-title">AI議事録 SaaS LP</h3>
+            <p class="work-desc">BtoB向けAIツールの無料トライアル獲得LP。機能訴求と社会的証明を組み合わせ、リード獲得を最大化。</p>
+            <ul class="work-tags">
+              <li>HTML / CSS / JS</li>
+              <li>スクロールアニメ</li>
+              <li>料金プラン表示</li>
+            </ul>
+            <div class="work-actions">
+              <a href="#" class="btn-link">詳細を見る <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-contact" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <p class="section-label" style="color:#a5b4fc">Contact</p>
+        <h2 class="contact-title">LP制作のご相談、<br>お気軽にどうぞ。</h2>
+        <p class="contact-desc">納期・ご予算・業種を問わず、まずはお気軽にご相談ください。<br>通常1営業日以内にご返信します。</p>
+        <a href="mailto:reiyuguitar@gmail.com" class="btn btn-white">メールで相談する</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">Portfolio</p>
+      <p class="footer-copy">&copy; 2025 Syamiko. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Header scroll effect
+    const header = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Scroll-in animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.skill-card, .work-card, .about-grid').forEach(el => {
+      el.classList.add('fade-up');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
